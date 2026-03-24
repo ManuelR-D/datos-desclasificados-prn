@@ -1,0 +1,21 @@
+laco dará aviso a la Central; para ello, accionará el pulsador o llave de llamada.
+
+6. Atención de los Enlaces: Cuando hubiere transcurrido un tiempo suficiente sin que se detectara señal de limitación de tráfico, por parte de los corresponsales interconectados, se controlará el mismo, utilizando para ello el miliamperímetro y las llaves rotativas y de control (transmisión – recepción), incorporadas a la Central, procediendo de la siguiente manera:
+
+- Colocar la llave rotativa en el número correspondiente a la posición del corresponsal a controlar. EJ.: para verificar si trabaja el corresponsal de la posición 5, la llave será colocada en el número 5 (cinco).
+
+- La llave de dos posiciones T – R, para control de transmisión y recepción, deberá ser colocada primero en una posición y luego en la otra; si el corresponsal está transmitiendo o recibiendo, la aguja del miliamperímetro oscilará al ser colocada en "T" o en "R", respectivamente.
+
+- La aguja del miliamperímetro en absoluto reposo, indicará que no se cursa tráfico en ese momento.
+
+7. Desconexión de un enlace: Previamente, antes de desconectar un enlace, el operador de la Central deberá cerciorarse que efectivamente los corresponsales han finalizado su tráfico. Fallos y escapes de líneas o desperfectos en los instrumentos pueden inducir falsamente, y, por ello, antes de actuar, es conveniente tomar contacto con uno de los corresponsales para asegurarse que ha finalizado o continúa el tráfico entre ambos.
+
+8. La Central no responde al llamado del corresponsal: Puede ocurrir que un cliente con la toma incluida en la C.L. no obtenga respuesta. Ante esta situación se procederá de la siguiente manera:
+
+- Fijarse que la aguja del miliamperímetro de la fuente se incline hacia la izquierda al accionar el pulsador o llave de llamada; esto indica que la señal es normal.
+
+- Tocando en la máquina, dicha aguja debe oscilar en el centro; esto indica que la línea está bien, por lo menos entre el puesto y la Central Telefónica local.
+
+- Si la fuente de alimentación no tuviera miliamperímetro, se llamará directamente a la Central Telefónica local para que se verifique la falla.
+
+/////

@@ -1,0 +1,22 @@
+8) Estación Transmisora: Estación que transmite el mensaje.
+9) Estación Retransmisora: Estación que retransmite el mensaje.
+10) Estación Receptora: Estación que recibe el mensaje. También se llama así al Centro Receptor.
+
+VI.- HORAS
+1) Hora de Origen: Es la hora en que el promotor redacta el mensaje.
+2) Hora de Transmisión: Es la hora en que el mensaje está cursado. Cuando se debe acusar recibo a un mensaje, la hora de transmisión que debe considerarse es aquella en que el corresponsal acusa recibo.
+3) Hora de recepción: Es la hora en que una estación termina de recibir un mensaje.
+4) Hora de Entrada: Es la hora en que un mensaje es dado a una Central de Tráfico para su trámite.
+5) Hora de Entrega: Es la hora en que el mensaje es entregado al destinatario (Persona u oficina autorizada).
+6) Grupo fecha hora: La hora y la fecha que se redacta en el mensaje la impone el promotor o remitente utilizando el GRUPO fecha hora, que es normalmente la combinación de seis números de los cuales los dos primeros determinan la fecha (día del mes correspondiente), los dos siguientes la hora y los últimos los minutos.
+Ejemplo: Un mensaje impuesto el día 2 de noviembre a las 1200 horas 30 minutos, el grupo fecha hora deberá ser GH 021230.
+
+VII.- REQUISITOS
+1) Fidelidad: Es el requisito que debe cumplir toda comunicación, para asegurar que los mensajes lleguen a destino sin errores ni mutilaciones.
+2) Rapidez: Es el requisito que debe cumplir toda comunicación, para hacer llegar los mensajes a destino en oportunidad y en el menor tiempo posible.
+3) Seguridad: Es el requisito de toda comunicación tendiente a evitar que el oponente obtenga información de valor.
+4) Prioridad: Es el grado de precedencia con que debe diligenciarse todo el proceso de una comunicación. Lo establece el remitente o promotor.
+
+5) Clasificación de Seguridad: Es la clasificación (secreto "S"; Confidencial "C"; Reservado "R" y Público "P"), que establece el promotor a fin de imponer restricciones sobre el tratamiento interno, divulgación del contenido y grado de seguridad criptográfico que debe darse en cada mensaje.
+6) Clasificación de Prioridades: Es clasificación (muy urgente; urgente; diferido; simple) que establece el promotor de acuerdo al grado de urgencia que requiere la transmisión de determinada información.
+A un mensaje no deberá asignársele prioridad más alta que la que asegure que llegue a su destinatario a tiempo.

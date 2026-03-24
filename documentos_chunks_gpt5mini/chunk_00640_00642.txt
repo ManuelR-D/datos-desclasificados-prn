@@ -1,0 +1,23 @@
+INSTRUCCIONES PARA REALIZAR LA PREPARACION DE CINTAS
+-----------------------------------------------------
+
+PREPARADAS
+----------
+
+1) Despues de accionar el pulsador del "Teleconector" correspondiente a la operacion en "LOCAL", incluir el perforador y pulsar la tecla "LETRAS", no menos de 10 veces. Luego se pulsará la tecla "NUEVA LINEA" (o retroceso de castillo o interlínea), y a continuación se transcribirá el mensaje tal como si se lo hubiera transmitido a mano.
+
+2) Finalizada la transcripción del mensaje en cinta perforada se pulsará la tecla "LETRAS Y CONTINUO", hasta que falten 5 cm. aproximadamente de cinta totalmente perforada.
+
+3) La tecla "QUIEN ES" (Ing) nunca deberá usarse en la preparación de cintas perforadas.
+
+4) Si al estar preparando cintas en "LOCAL" sonase el amplificador del teleconector, esto indica que dentro de 3' ó 4' se va a hacer presente una llamada. El operador procederá seguidamente a desconectar el perforador, para evitar que conteste con el mensaje que se estaba perforando, con el que [ilegible].
+
+5) CORRECCION DE ERRORES EN LA PREPARACION DE CINTAS PERFORADAS
+
+Se hará retroceder la cinta perforada (pulsando la tecla de "RETROCESO", de un paso de la cinta), tantas operaciones como caracteres errados se deban eliminar, contando también retrocesos de castillo, interlíneas, espacios, etc.
+
+Seguidamente se pulsará la tecla "LETRAS", tantas veces como pasos de retroceso se hayan efectuado en la cinta, concurriendo así igual cantidad de anulaciones en la misma. A continuación se prosigue el texto correcto.
+
+6) CORRECCION DE ERRORES EN FORMA MANUAL DE UN [ilegible]
+
+Si se ocasionara un error, pulsando con la tecla [ilegible] se anulará la palabra transmitida, regresando la cinta a la sigla "NRA", repitiendo a continuación la palabra correcta por Ej.: SOLICITUD. (LEER) SOLICITUD. En caso de que persista un error, se procederá a volver a [ilegible] y [ilegible] la corrección.

@@ -1,0 +1,45 @@
+SECRETO
+
+Presidencia de la Nación Argentina
+Secretaría de Informaciones de Estado
+Inteligencia
+
+/// 
+• División Acción Psicológica                        B.II.3.b.
+• División Enlace                                   B.II.3.c.
+
+SUBSECRETARIA "C"                                   C.
+
+x Departamento PERSONAL                             C.-.1.
+. División A                                        C.-.1.a.
+. División B                                        C.-.1.b.
+
+x Departamento SISTEMA DE COMUNICACIONES            C.-.2.
+. División Comando                                  C.-.2.a.
+. División Operativa                                C.-.2.b.
+
+- DIRECCION APOYO                                   C.I.
+. División Logística                                C.I.-.a.
+. División Automotores                              C.I.-.b.
+. División Sanidad                                  C.I.-.c.
+. División Seguridad                                C.I.-.d.
+. Mesa General de Entradas y Salidas                C.I.-.-.1.
+. Imprenta                                          C.I.-.-.2.
+. Casino                                            C.I.-.-.3.
+
+x Departamento TECNOLOGICO                          C.I.l.
+. División Técnica                                  C.I.l.a.
+. División Electrónica                              C.I.l.b.
+. División Abastecimiento                           C.I.l.c.
+. División Foto-Cinematografía y Pericia            C.I.l.d.
+. Sección Centro Copiador                           C.I.l.-.1.
+
+- DIRECCION ESCUELA NACIONAL DE INTELIGENCIA       C.II.
+
+SUBDIRECCION                                        C.II.S.
+. Secretaría                                        C.II.S.-.a.
+. Equipo Móvil                                      C.II.S.-.a.
+
+x Departamento PLANES                               C.II.l.
+. División Programación                             C.II.l.a.
+. División Evaluación                               C.II.l.b.

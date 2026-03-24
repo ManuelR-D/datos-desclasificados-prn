@@ -1,0 +1,39 @@
+CLASIFICACION DE LA INFORMACION
+
+Para clasificar una información, en lo que a la valorización de
+la misma se refiere, se debe tener en cuenta fundamentalmente la
+fuente de donde emana como así tambien, el grado de posibilidad
+de que el hecho que motiva la información se haya producido o se
+produzca...
+
+TABLA DE VALORIZACION
+
+Fuente de Información                         Grado de Posibilidad
+
+A - COMPLETAMENTE CONFIABLE                   1 - CONFIRMADO(otras fuentes)
+B - NORMALMENTE CONFIABLE                     2 - MUY PROBABLE
+C - REGULARMENTE CONFIABLE                    3 - PROBABLE
+D - NORMALMENTE NO CONFIABLE                  4 - POCO PROBABLE
+E - NO CONFIABLE                              5 - IMPROBABLE(PROBABLEMENTE
+                                                NO SEA VERDAD)
+F - LA CONFIABILIDAD NO PUEDE                 6 - LA VERDAD NO PUEDE SER
+  SER JUZGADA                                    JUZGADA
+
+
+A traves del siguiente ejemplo se indica la correcta aplicación
+de la tabla:
+
+" Se tiene conocimiento que con motivo de la iniciación de las
+" obras del dique xx, ingresarían al país 1.500 ciudadanos Boli-
+" vianos que serían contratados por la empresa a cargo de dicha
+" obra.
+
+VALORIZACION: A-1
+
+Significa que la fuente que la proporciono (A) es completamente
+confiable y la posibilidad de que el hecho se produzca está
+"confirmado" (1).
+
+Si en cambio se le hubiera dado una valorización C-4, significa
+que la fuente de donde emano la informacion es "regularmente
+confiable" (C) y "poco probable" que el hecho se produzca (4).-

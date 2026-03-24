@@ -1,0 +1,73 @@
+SECRETO
+
+Presidencia de la Nación Argentina
+Secretaría de Informaciones de Estado
+
+///
+
+x Departamento CONTRAINTELIGENCIA.                    A.II.4.
+. División Fichero.                                     A.II.4.a.
+. División Org. Arm. y Clandestinas.                    A.II.4.b.
+. División Situación Subversiva.                        A.II.4.c.
+. Sección Inteligencia Técnica.                         A.II.4.-.1.
+. Sección Doc. y Public.                                A.II.4.-.2.
+
+x Departamento CONTRAESPIONAJE                          A.II.5.
+. División "Cortina de Hierro".                         A.II.5.a.
+. División "Minorías".                                  A.II.5.b.
+
+- DIRECCION OPERACIONES INFORMATIVAS.                   A.III.
+. División Reunión.                                     A.III.-.a.
+. División Operaciones Especiales.                      A.III.-.b.
+. División Documentación Técnica.                       A.III.-.c.
+
+x Departamento "OT.I."                                  A.III.1.
+. División Técnica.                                     A.III.1.a.
+. División Servicio Exterior.                           A.III.1.b.
+. División Interior.                                    A.III.1.c.
+
+x Departamento "OT.II."                                 A.III.2.
+. División "A"                                          A.III.2.a.
+. División "B"                                          A.III.2.b.
+
+x Departamento OPERACIONES TECNICAS.                    A.III.3.
+. División Técnica "I"                                  A.III.3.a.
+. División Técnica "II"                                 A.III.3.b.
+. División Técnica "III"                                A.III.3.c.
+
+x Departamento INSPECCION DELEGACIONES REGIO
+NALES Y ENLACES MINISTERIALES Y PROVIN-
+CIALES.                                                 A.III.4.
+. División Enlaces Ministeriales.                       A.III.4.a.
+
+///
+
+SECRETO
+
+Presidencia de la Nación Argentina
+Secretaría de Informaciones de Estado
+
+///
+
+. División Compras.                                     S.-.2.c.
+. División Contabilidad de Materiales.                  S.-.2.d.
+. División Administración Secreta.                      S.-.2.e.
+
+x Departamento ASESORIA LETRADA.                        S.-.3.
+. División Dictámenes.                                  S.-.3.a.
+. División Trabajos Especiales y Asuntos
+  Contenciosos.                                         S.-.3.b.
+
+----
+
+NOTA: las Direcciones y Departamentos independientes que apre-
+cien que para una mejor identificación de sus dependen-
+cias deban figurar las Secciones que las integran, agre-
+garán al final de la sigla correspondiente, el número
+arábigo que las identificará.
+
+- Ej: DIRECCION INTERIOR                                A.II.
+  x Departamento Social.                                A.II.1.
+  . División Educacional.                               A.II.1.a.
+  - Sección..............                               A.II.1.a.1.
+  - Sección..............                               A.II.1.a.2.

@@ -1,0 +1,48 @@
+S E C R E T O
+
+Presidencia de la Nación Argentina
+Secretaría de Informaciones de Estado
+Inteligencia
+
+///
+
+x Departamento CONTRAESPIONAJE                         A.II.5.
+. División Cortina de Hierro                         A.II.5.a.
+. División Minorías                                  A.II.5.b.
+
+- DIRECCION OPERACIONES INFORMATIVAS                 A.III.
+SUBDIRECCION                                         A.III.S.
+. División Reunión                                   A.III.-.a.
+. División Operaciones Especiales                    A.III.-.b.
+. División Documentación Técnica                     A.III.-.c.
+
+x Departamento OT.I.                                 A.III.1.
+. División Técnica                                   A.III.1.a.
+. División Exterior                                  A.III.1.b.
+. División Interior                                  A.III.1.c.
+
+x Departamento OT.II.                                A.III.2.
+. División Coordinación Contraespionaje              A.III.2.a.
+. División Operacional                               A.III.2.b.
+. División Control                                    A.III.2.c.
+. División Apoyo                                     A.III.2.d.
+
+x Departamento OPERACIONES TECNICAS                  A.III.3.
+. División Técnica I                                 A.III.3.a.
+. División Técnica II                                A.III.3.b.
+. División Técnica III                               A.III.3.c.
+
+x Departamento INSPECCION DELEGACIONES REGIO
+NALES Y ENLACES MINISTERIALES Y PROVINCIALES        A.III.4.
+. División Enlaces Ministeriales                     A.III.4.a.
+. Órganos Informativos                               O.I.
+. Defensa                                            O.I.1.
+. Justicia                                           O.I.2.
+. Interior                                           O.I.3.
+. Relaciones Exteriores y Culto                      O.I.4.
+. Bienestar Social                                   O.I.5.
+. Educación                                          O.I.6.
+. Trabajo                                            O.I.7.
+. Economía                                           O.I.8.
+
+///

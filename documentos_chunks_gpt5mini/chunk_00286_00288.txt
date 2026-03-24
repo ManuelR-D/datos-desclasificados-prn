@@ -1,0 +1,25 @@
+Estrictamente Secreto y Confidencial
+
+DEPARTAMENTO ASESORIA LETRADA
+2
+
+       ___________________________
+      |                           |
+      |  DEPARTAMENTO             |----- Ayudantía    2
+      |  ASESORIA  LETRADA        |
+      |___________________________|
+               |
+               |
+         ____________
+        |            |
+        |   ASESORES | 2
+        |____________|
+
+32
+
+SUBSECRETARIA DE INTELIGENCIA
+DE ESTADO
+
+"A"
+
+[texto vertical en margen derecho: SUBSECRETARIA "A"]

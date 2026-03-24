@@ -1,0 +1,100 @@
+INSP. DEL. REG. Y ENL. MINIS. Y PROV.        [ACTUAL]
+
+         SI PROV.                       JEFE DTO.
+                                        C.1-1                 DIV. ENL.MIN.
+                                                              C.1-1
+                                                              C.2-1
+
+                                      ENC.
+                                      A-2.1
+
+                                 DIV. ENL. PROV.
+                                       A.1-1
+
+DEL. REG. SIDE                      ENC.            SEC.
+BAHIA BLANCA                        A.2           FIN E INV.
+C-1-?  ACT.-2                                    A.2.2
+C-2.6  B.1-4
+A-2-4  B.2-1
+
+DEL. REG. SIDE
+MAR DEL PLATA
+C-1-1
+C-2-7  B.1-1
+A-2-2  B.2-?
+
+DEL. REG. SIDE
+LA RIOJA
+C-1
+C-2  B.1
+A.2  B.2
+
+DEL. REG. SIDE
+ROSARIO
+C-1-1
+C-2-9  B.1
+A-2-7  B.2-1
+
+DEL. REG. SIDE
+SALTA
+C-1
+C-2  B-1
+A-2  B-2
+
+                                  SEC.
+                                  FICH.Y ARCH.
+                                  A-2.2
+
+                                  SEC. ENT.
+                                  SAL.Y EST.
+                                  A-2-2
+
+                                  SEC. REQ.
+                                  INF. Y ADM.
+                                  A.2-2
+
+                            ORG. ADEL. SIDE
+                                FORMOSA
+                                C-1
+                                C-2  B-1
+                                A-2  B-2
+
+          [cuadro punteado]
+          DEL. REG. SIDE DE FORMOSA
+          C-1
+          C-2    B.1
+          A-2    B.2
+
+DEL. REG. SIDE                    DEL. REG. SIDE
+CORDOBA                           CORRIENTES
+C-1-2                             C-1-1
+C-2-9  B.1-1                      C-2-6  B.1-2
+A-2-7  B.2-4                      A-2-6  B.2-1
+
+DEL. REG. SIDE
+MENDOZA
+C-1-2
+C-2-3  B.1-1
+A-2-4  B.2-3
+
+DEL. REG. SIDE
+NEUQUEN
+C-1-1
+C-2-2  B.1-1
+A-2-6  B.2-1
+
+DEL. REG. SIDE
+TUCUMAN
+C-1-1  A(???) [ilegible]
+C-2-7  B.1-2
+A-2-6  B.2-1
+
+RESUMEN
+C.1 .15
+C.2 .50  B.1 .9
+A.2 .55  B.2 .9
+
+DIFERENCIAL
+C.1
+C.2  B.1
+A.2  B.2

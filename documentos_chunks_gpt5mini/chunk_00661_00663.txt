@@ -1,0 +1,82 @@
+5.2. No deberá transmitir un mensaje a un corresponsal,
+para que éste lo entregue al destinatario, salvo que
+se trate de mensajes de servicio.
+
+6. Horario de trabajo de los corresponsales:
+
+6.1. El Jefe del Puesto Central deberá estar enterado fehaciente
+de los horarios de trabajo de cada corresponsal. Estos horarios deberá hacérlos conocer a JEFE CENTRAL, mediante un mensaje de servicio.
+
+6.2. Además de lo determinado en 6.1., deberá confeccionarse
+un "PLAN DE LLAMADA" a los corresponsales, para casos
+de necesidad de transmisión de mensajes de procedencia
+"muy urgente" o [ilegible], a fin que el corresponsal deseado
+concurra al puesto a atender la máquina. Asimismo,
+informará a JEFE CENTRAL y a cada uno de los corres-
+ponsales, el medio a utilizar por éstos para requerir
+que un operador de la Central atienda un llamado
+fuera del horario habitual de trabajo, cuando éste no
+sea continuo.
+
+6.3. Cuando la cantidad de corresponsales así lo exija, se
+establecerá para cada uno de ellos un horario de rutina,
+para utilizar la línea con JEFE CENTRAL, respetando
+los horarios habituales de aquellos. Esto deberá ser
+informado a JEFE CENTRAL.
+
+7. Cierre del servicio:
+
+7.1. El cierre del servicio para el puesto Central y sus
+corresponsales, lo dispone diariamente JEFE CENTRAL
+en base a sus necesidades. Recibida la comunicación
+de cierre de servicio, el operador de la central lo
+comunica a sus corresponsales.
+
+7.2. Los puestos centrales que no tienen servicio permanen-
+te, no deben dar por terminada su atención diaria,
+sin haber recibido la disposición expresa de JEFE
+CENTRAL mencionada en 7.1.
+
+8. Proposiciones a elevar ante inconvenientes eventuales o de
+rutina que se presenten en el cumplimiento de la presente
+disposición.
+
+8.1. Ante cualquier inconveniente que se presentare para
+el cumplimiento de esta Disposición, deberá hacerlo
+conocer a JEFE CENTRAL, informando la novedad para
+su estudio o proponiendo las modificaciones que
+considere convenientes.
+
+II - DISPOSICIONES PARTICULARES PARA LOS PUESTOS TELETIPOGRÁFICOS
+
+1. Transmisión y recepción de mensajes.
+
+1.1. El Jefe del Puesto deberá permitir la imposición de mensajes
+por este medio, a las autoridades debidamente autoriza-
+das por:
+- Esta Secretaría de Informaciones de Estado.
+- El Señor Delegado Provincial ante la S.I.D.E.
+- El Señor Jefe de la División Informaciones de la Policía
+  Provincial.
+- Las autoridades de los destacamentos de Inteligencia
+  del Ejército.
+- La autoridad de la repartición donde se encuentra insta-
+  lada la máquina.
+
+1.2. Para poder efectuar un debido control, el Jefe del Puesto
+deberá llevar un archivo de "Registro de Firmas" de
+las personas autorizadas a firmar los mensajes. Dicha
+personas, también estarán autorizadas para realizar con-
+ferencias y operar la máquina para transmitir o recibir
+mensajes personales.
+
+1.3. Cuando se deba recibir un mensaje destinado a una auto-
+ridad que no pertenezca a la Dependencia donde se encuent-
+ra instalada la máquina, deberá requerir telefónicamente a dicha
+autoridad, la presencia en el puesto de una de las personas
+autorizadas para que reciba el mensaje.
+
+1.4. Los operadores autorizados para recibir o transmitir
+mensajes, deberán observar un estricto cumplimiento de
+las limitaciones que rigen el tráfico de la red telegráfica
+de la S.I.D.E.

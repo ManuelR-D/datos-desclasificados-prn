@@ -1,0 +1,33 @@
+DOCUMENTACION Y ARCHIVO
+
+Cada puesto de comunicaciones llevará la siguiente documentación:
+
+- Libro de Guardia: (Ver Anexo 4)
+  Se llevará diariamente y en él se anotarán todas las novedades del tráfico, equipos, ruedas, órdenes permanentes y documentación, etc.
+  Una vez completado cada libro será archivado por el término de cinco (5) años. Cumplido este plazo, se incinerarán, previa documentación por acta y asentando dicha novedad en el libro de guardia en curso.
+
+- Carpeta archivo de "Mensajes Transmitidos": Luego de controlado el texto de la transmisión, la misma se pegará al dorso del original y ambos ejemplares se archivarán.
+
+- Cuaderno registro de "Mensajes entre radios": Para tal fin se habilitará un cuaderno con hojas foliadas, en donde quede constancia de la entrega de cada mensaje al destinatario.
+
+- Carpeta de "Mensajes Recepcionados": Se archivarán unidos al original con la constancia de retransmisión, en la que deberá constar la fecha y hora de recepción por el puesto destinatario.
+
+- Fichero de tarjetas de "Registro de Firmas".
+
+PROCEDIMIENTOS Y NORMAS A TENER EN CUENTA PARA EFECTUAR ENLACES.
+
+Los procedimientos y normas que se indican, deben ser tenidos en cuenta por los corresponsales intervinientes de la Red, a fin de que la misma sea utilizada integralmente sin que se presenten inconvenientes en la obtención de las comunicaciones originadas por desconocimiento en el procedimiento para solicitar y/o efectuar los distintos enlaces.
+
+1. Llamada a Central Cabecera o Subcentral: Todos los corresponsales, aspirantes o directos de la Central Cabecera o de cualquiera de las subcentrales, deberán proceder de la siguiente manera:
+   - Accionar por un instante la llave o pulsador de llamada correspondiente.
+   - Efectuado ésto, en la Central Teletipográfica, se pone en funcionamiento el sistema de llamada visual y auditiva, que permite al operador escuchar e individualizar a quien llama.
+
+2. Atención de una llamada: Recibida la señal de llamada, el operador atiende la misma, identificándose; lo mismo deberá hacer el corresponsal y a partir de ese momento, estará en condiciones de solicitar lo deseado.
+
+3. Enlaces entre corresponsales: Están a cargo de las distintas centrales; para ello, los operadores deberán tener presente las siguientes indicaciones:
+   - Antes de interconectar a un corresponsal, previamente tomará contacto con el otro, para anunciarle con quien lo comunicará.
+   - Luego de establecido este contacto, recién procederá a intercomunicar a ambos, controlando que se haya efectuado el enlace.
+
+4. Interrupción de una comunicación: En caso de interrumpirse una comunicación luego de iniciada o que el corresponsal no recibiere normalmente, se dará aviso a la Central; para que ésta atienda, se accionará la llave o pulsador de llamada correspondiente, como si se tratara de un nuevo llamado.
+
+5. Finalización de Tráfico: Una vez concluida la comunicación entre dos corresponsales, el que inició la solicitud de enlace... [ilegible]

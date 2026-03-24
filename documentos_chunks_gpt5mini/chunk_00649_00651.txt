@@ -1,0 +1,48 @@
+LIBRO DE GUARDIA
+=================
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│                           Fecha             Nº de mensaje                  │
+│  D   M   A   Hora   Transm.     Recib.   Retrans-   DE   PARA   OBS.      │
+│                       tido.                  mitido.                        │
+│                                                                            │
+└────────────────────────────────────────────────────────────────────────────┘
+
+- Este libro debe ser foliado.
+
+- Se deberán anotar todas las novedades producidas en el Puesto.
+
+- Las anotaciones en el "Libro de Guardia", constituyen el primer medio de prueba en cualquier averiguación realizada sobre hechos ocurridos en las actividades de los puestos.
+
+- Los asientos deben efectuarse con toda claridad y precisión, inmediatamente después de ocurrida una novedad o realizar cualquier actividad, de tal modo que digan en exacto orden cronológico, que fechas, horas y minutos.
+
+- Las novedades o actividades que deben anotarse en el libro de Guardia son las siguientes:
+
+1) Número de los mensajes transmitidos, recibidos y retransmitidos.
+
+2) Tráfico pendiente al entregar o dejar el turno.
+
+3) Novedades en el funcionamiento de los equipos e instalaciones, estado de las líneas, etc.-
+
+4) Atención técnica y mantenimiento de los equipos (Servicio)
+
+5) Toda otra novedad, que de alguna manera interese al puesto o a la red en general.
+
+6) Las novedades importantes que se produzcan durante el turno, deben ser subrayadas con un trazo rojo.
+
+- Firmas en el Libro de Guardia:
+
+El señor Delegado firma el Libro de Guardia al cierre del último día del mes, al final de la página.
+
+El operador de turno firma las iniciaciones, entregas, recepciones y finalizaciones de los servicios de turno.
+
+PULSADOR· DE
+LLAMADA
+
+NO
+
+LINEA - LOCAL
+
+CORRESPONSAL
+
+1     2

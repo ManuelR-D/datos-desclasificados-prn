@@ -1,0 +1,46 @@
+LETRAS, NUMEROS Y FIGURAS : SIGNIFICADO PARA SU UTILIZACION
+
+TECLAS DE SERVICIO:
+
+[A...]
+
+[1...]
+
+Letras y cifras, gobiernan la emisión simple
+de las señales de cambio. La letra A... no
+la misión de [ilegible] en [ilegible] el numero de
+la máquina. En máquinas OLIVETTI, para escribir
+signos y números, se aprieta previamente
+la tecla "CIFRAS"; en máquinas REMINGTON,
+se aprieta la tecla Nº 1.... Para escribir le-
+tras en máquina OLIVETTI, se aprieta la te-
+cla que dice LETRAS y en la máquina REMIN[GI]TON,
+la tecla con la letra A....-
+
+[<]
+Se aprieta para retroceso del carro.
+
+[≡]
+Se aprieta para levantar el papel.
+
+[◊]
+Identificación y respuesta automática del
+corresponsal, Ej.: (Aquí es).
+
+[✳]
+Esta tecla gobierna la emisión de señales,
+que hacen actuar la máquina receptora, el
+dispositivo de respuesta automática; respon-
+diendo — ¿Quién es?. —
+
+[⌂]
+Tecla del timbre que gobierna emisión de la
+señal que hace accionar un timbre en el apa-
+rato receptor, para llamar la atención del
+Operador.
+
+[...]
+Si aprieta esta tecla, significa "CONTINUO";
+gobierna la emisión continua de la señal cor-
+respondiente al último carácter preceden-
+temente registrado sobre la barra de emisión.

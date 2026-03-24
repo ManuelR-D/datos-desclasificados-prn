@@ -1,0 +1,98 @@
+DIRECTIVAS DE COMUNICACIONES
+
+I - DISPOSICIONES PARTICULARES PARA LOS PUESTOS [ILEGIBLE] 
+[ILEGIBLE] ANTE LAS DIVERSAS SITUACIONES QUE [ILEGIBLE]
+
+Los procedimientos que se indican en las presentes
+disposiciones, deben complementarse con la preocupación,
+responsabilidad o iniciativa del Jefe del Puesto u operador
+para lograr una mayor eficiencia de la Red; objetivo común
+que debe predominar en todos sus componentes.
+
+1. Medios de comunicación complementarios.
+
+El Jefe del Puesto debe conocer fehacientemente los
+medios de comunicación que dispongan los distintos organismos
+oficiales de la ciudad asiento del puesto, para poder,
+en caso de necesidad, enviar por esos medios una información
+o recado a cualquiera de los corresponsales directos
+dependientes de esa Central o a SIDE CENTRAL.
+
+Una vez ubicados y luego de haberse tomado los contactos
+necesarios, se deberá informar al Departamento Sistema
+de Comunicaciones de esta Secretaría para su registro.
+
+2. Cuando quede incomunicado con alguno de sus corresponsales
+o con SIDE CENTRAL.
+
+Deberá comunicarse con la oficina de ENTEL, o compañía
+de teléfonos de la zona, según corresponda, efectuando
+el reclamo correspondiente para verificar si la falla
+es de la línea o de la máquina del corresponsal.
+
+2.1. Si la falla es de línea: al comprobar que la falla es
+de la línea, procederá de la siguiente manera:
+
+a) Recabará su inmediata reparación.
+
+b) Asentará en el Libro de Guardia dicha novedad, dejando
+constancia de la hora y el Nº de orden y/o nombre de la
+persona que atendió el reclamo.
+
+c) Informará de inmediato a SIDE CENTRAL, mediante un
+mensaje de servicio, la novedad y las medidas tomadas,
+utilizando si es necesario, un medio de comunicación
+complementario.
+
+d) Continuará insistiendo, con la periodicidad que en
+cada caso aconseje, ante la repartición donde inicialmente
+efectuó el reclamo, hasta lograr la puesta en servicio
+de la línea, efectuando en todos los casos las anotaciones
+determinadas en b).
+
+a) Informará de inmediato a SIDE CENTRAL, mediante un
+mensaje de servicio, la rehabilitación de la línea,
+indicando fecha y hora de la normalización del servicio.
+
+2.2. Si la falla es de la Central o máquina de esa Provincia.
+Ante esta circunstancia procederá así:
+
+a) Recabará su reparación ante la firma proveedora,
+si el elemento está bajo garantía, o ante quien lo
+haya contratado el mantenimiento de los equipos.
+
+b) Informará a SIDE CENTRAL, mediante un mensaje de
+servicio, la novedad y tiempo probable para su reparación,
+utilizando, si es necesario, un medio de comunicación
+complementario. Posteriormente informará la puesta
+en servicio del equipo.
+
+2.3. Si la falla es de la máquina de un corresponsal. Al
+comprobar esta novedad, se procederá de la forma
+siguiente:
+
+a) Informará a dicho corresponsal, por un medio de
+comunicación complementario, que la incomunicación
+se ha producido por fallas de su máquina, a efectos
+que éste gestione la reparación.
+
+b) Informará de inmediato a SIDE CENTRAL dicha novedad,
+mediante un mensaje de servicio.
+
+c) Periódicamente recabará de dicho corresponsal información
+sobre el proceso de reparación y la contestación que
+reciba, la transmitirá a SIDE CENTRAL.
+
+d) Al ser puesta en servicio, informará de inmediato
+tal circunstancia a SIDE CENTRAL.
+
+3. Información diaria a SIDE CENTRAL:
+
+3.1. Diariamente entre las 0800 y 0830 horas, recabará de
+cada uno de los corresponsales de esa Central, las novedades
+que pudieran existir en lo referente a líneas y máquinas.
+
+3.2. Hecha la comprobación determinada en 3.1., informará
+a SIDE CENTRAL, entre las 08.30 y 09.00 horas, mediante
+mensaje de servicio, un resumen de las novedades
+de cada uno de sus corresponsales.

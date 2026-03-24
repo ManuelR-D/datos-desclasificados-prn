@@ -1,0 +1,62 @@
+NORMAS PRINCIPALES PARA LA OPERACION DEL TELEIMPRESOR
+EN "LOCAL" Y MEDIANTE EL SISTEMA UNIVERSAL DE UNA POSICION.
+
+1) Operación en "LOCAL".
+
+a— Se denomina operación en "LOCAL", a todas las tareas que
+se realizan en el teleimpresor sin conexión a líneas, por
+ejemplo perforación y control de cinta perforada, es decir,
+sin realizarse transmisión de información a otro corresponsal.
+
+2) Para operar en local, se coloca la llave de la fuente en po-
+sición "LOCAL".
+
+Estando en esa posición y si enciende el indicador luminoso
+de la fuente y suena la chicharra de llamada, es señal que
+están llamando para comunicarse con el Puesto Teleimpresor,
+por lo que deben colocarse la llave en posición de atención
+o sea en posición de línea.
+
+SISTEMA "SISTEMA UNIVERSAL DE DOS POSICIONES":
+
+3) En caso de conocer fuente de dos posiciones, se debe apretar
+el botón pulsador que indica línea - "LOCAL" y queda en po-
+sición de operar en local.
+
+Al recibir una llamada se enciende la señal luminosa de co-
+lor rojo de posición 1 ó 2, de acuerdo al correspondiente que
+llame.
+
+Entonces, procederá a tirar hacia afuera el pulsador, poniend-
+o en cuenta que quedan al descubierto las dos líneas llamadas
+y posteriormente atenderá al corresponsal, de acuerdo a
+la señal luminosa para línea 1 ó 2.--
+
+NOTA: Para consulta, ver indicaciones en el Anexo Nº 5 y 6.-
+
+ABREVIATURAS MAS USUALES USADAS EN EL TRAFICO POR TELIMPRESOR.
+
+A D - Adelanto - Transmita.
+A R - Fin de la Transmision.
+A S - Espere un instante.
+EESE - Indica que se ha cometido un error.
+FN - Se utiliza para individualizar al promotor (Remitente)
+INTO - Se utiliza para individualizar al destinatario INDI-
+VIDUATIVO.-
+TO - Se utiliza para individualizar al destinatario EJECUTIVO.
+SVC - Se emplea cuando se cursa un mensaje de servicio.
+
+CODIGO "Q"
+
+QTC? - Cuántos mensajes tiene para transmitir?
+QRV? - Pregunta si está listo para recibir.
+QSL? - Quiero darme acuso de recibo?
+QRT? - Pregunta que está o quedará fuera de servicio.
+QRX? - A qué hora volverá a llamar?
+QAP? - Debo quedar atento?
+QIT? - Qué hora es exactamente?
+QIZ? - Por no recibir indicativo, pregunta quién lo llama.
+QRA? - Cómo se llama su estación?
+
+Sin el signo de interrogación se usa para contestar afirmativamente:
+Ej.: QSL = Le acuso recibo.

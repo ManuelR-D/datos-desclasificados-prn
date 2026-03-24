@@ -1,0 +1,38 @@
+SECRETO
+
+Presidencia de la Nación Argentina
+Secretaría de Informaciones de Estado
+
+///
+
+x Departamento TECNOLOGICO.                          C.I.1.
+. División Técnica.                                  C.I.1.a.
+. División Electrónica.                              C.I.1.b.
+. División Abastecimiento.                           C.I.1.c.
+. División Foto-Cinematografía y Pericia.            C.I.1.d.
+. Sección Centro de Copiado.                         C.I.1.-.1.
+
+- DIRECCION ESCUELA NACIONAL DE INTELIGENCIA.       C.II.
+x Departamento PLANES.                               C.II.1.
+x Departamento ESTUDIOS.                             C.II.2.
+. División Programación.                             C.II.2.a.
+. División Ejecución.                                C.II.2.b.
+
+x Departamento CURSOS.                               C.II.3.
+. División Documentación.                            C.II.3.a.
+. División Apoyo Didáctico.                          C.II.3.b.
+
+AREA SEDE.                                           S.
+. Ayudante Secretario.                               S.--.a.
+
+- DIRECCION "OP.I.17".                               S.I.
+
+x Departamento PLANEAMIENTO.                         S.-.1.
+. División Org.Política y Doctrina.                  S.-.1.a.
+. División Instrucción, Planes y Coordinación.       S.-.1.b.
+
+x Departamento FINANZAS.                             S.-.2.
+. División Presupuesto.                              S.-.2.a.
+. División Administración Pública.                   S.-.2.b.
+
+///

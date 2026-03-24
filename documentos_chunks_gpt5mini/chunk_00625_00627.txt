@@ -1,0 +1,93 @@
+Los mensajes transmitidos por vía alámbrica pueden ser
+interceptados con elementos técnicos especiales por consi-
+guiente, para lo cual el oponente debe poseer equipos adecuados y ubi-
+carse con ellos sobre nuestra línea.
+
+CONSIDERACIONES A TENER EN CUENTA POR MEDIOS ALÁMBRICOS
+
+- Sólo podrán ser establecidas cuando se cuente con la
+correspondiente autorización.
+
+Antes de realizarse la misma, será responsabilidad del
+operador advertir al interesado las normas fundamentales que
+rigen el tráfico, a fin de evitarse todo tipo de transgresio-
+nes que pudieran cometerse.
+
+ASPECTOS FUNDAMENTALES A TENER EN CUENTA
+
+La seguridad a establecer en las comunicaciones, se
+realiza teniendo en cuenta los siguientes aspectos:
+
+1) Que al cursar tráfico, por cualquier medio, se haga con plena
+   conciencia de responsabilidad que corresponde al que lo rea-
+   liza.
+
+2) Que la elección del medio más adecuado contribuirá:
+   a) A aumentar las posibilidades de mantener el mayor grado
+      de seguridad y reserva en el tráfico.
+   b) A un mayor rendimiento y garantías por parte del personal.
+
+Todas las medidas de seguridad en materia de tráfico
+y documentación, deberán ser completadas con otras de se-
+guridad física que, para cada caso particular, adoptará en su
+jurisdicción, el Jefe del Puesto.
+
+INCINERACION
+
+Se recomienda la incineración de todo mensaje, duplicado
+o carbónico que no interese, teniendo en cuenta que [ilegible]
+de los restos (son rotos o son trozados manualmente), [ilegible]
+posibilita al interesado reconstruir el texto y los carboncillos
+no lo [ilegible] a trazas perfectamente.
+
+MISION DEL ENCARGADO DEL PUESTO DE COMUNICACIONES
+
+La misión del encargado del puesto de comunicaciones
+será regular el diligenciamiento del tráfico impuesto de
+acuerdo a su procedencia, volumen y la situación de la red, co
+
+no así también velar por el cumplimiento de las normas de se-
+guridad que se hayan establecido.
+
+Cumplirá las siguientes funciones:
+
+- Respetará y hará respetar las consignas del puesto y los
+  procedimientos de tráfico en vigencia.
+
+- Controlará el normal funcionamiento y perfecto estado del ma-
+  terial o instalaciones. En caso de producirse novedades lo
+  informará a la autoridad de quien dependa, con la finalidad
+  de subsanar el inconveniente.
+
+- Dosificará el tráfico a evacuar de acuerdo con su procedencia
+  y volumen.
+
+- Controlará que los promotores de mensajes tengan la firma re-
+  gistrada, a tal fin llevará un fichero registro de firma de
+  todo el personal autorizado para imponer mensajes. (Anex.1
+  p.16).
+
+- Cuando el teleimpresor quede fuera de servicio, deberá eva-
+  cuar el tráfico por otros medios, anotará la novedad en el
+  libro de guardia e informará a la autoridad de quien dependa
+  con la finalidad de subsanar el inconveniente.
+
+- Efectuará las proposiciones que crea convenientes a la au-
+  toridad de quien dependa, para el logro de un mejor servicio.
+
+- Para su trabajo, se regirá por las órdenes impartidas por su
+  Jefe directo.
+
+- Deberá mantener permanentemente informado de la situación de
+  la red, dando cuenta de las novedades que se vayan producien-
+  do o subsanando a su superior inmediato.
+
+- Informará a la Empresa Nacional de Telecomunicaciones o em-
+  presas prestacionarias que correspondan, de toda novedad pro-
+  ducida por fallas en las líneas, para que sean subsanadas a
+  la brevedad.
+
+- Se mantendrá informado de las posibilidades de enlace por
+  otros medios existentes en la localidad (Fuerzas Armadas,
+  Fuerzas de Seguridad, medios públicos permanentes y otros),
+  que puedan utilizarse como complemento de la red propia.

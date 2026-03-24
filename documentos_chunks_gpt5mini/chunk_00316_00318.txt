@@ -1,0 +1,71 @@
+DIRECCION DE REUNION INTERIOR
+
+MISION
+
+Obtener información sobre los componentes correspondientes al ámbito interno y ejecutar las actividades específicas inherentes a fin de contribuir al cumplimiento de la misión de la Subsecretaría de Inteligencia de Estado "A".
+
+TAREAS
+
+1. Planear, dirigir y supervisar las actividades de reunión de información que se requieran sobre los componentes político, económico, social, psicológico, científico, tecnológico y subversivo.
+2. Planear, dirigir y supervisar la investigación de personas, organizaciones, entidades y medios de comunicación social que operan en el ámbito y su correspondiente registro.
+3. Planear y administrar el empleo de medios técnicos en la obtención de informaciones.
+4. Conducir las Delegaciones Provinciales y Ministeriales.
+5. Mantener relaciones con la Comunidad Informativa en sus áreas de responsabilidad.
+6. Reunir material cartográfico y bibliográfico del ámbito.
+7. Adoptar medidas de contrainteligencia referidas a las personas, documentación y material, a las instalaciones y a los sistemas técnicos empleados.
+8. Realizar educación descentralizada con el personal de su área.
+9. Integrar equipos de trabajo en la Central Nacional de Inteligencia.
+10. Ejercer el gobierno y administración del personal y material de su área de responsabilidad.
+11. Administrar los recursos financieros acordados y proponer el presupuesto de su área de responsabilidad.
+
+DIRECCION DE REUNION INTERIOR
+
+DIRECCION
+  AYUDANTIA
+  FINANZAS Y CONTROL DE CARGOS
+
+SUBDIRECCION
+
+DEPARTAMENTO CENTRAL DE REUNION
+  DIVISION DOCUMENTACION TECNICA
+    SECCION PLANES Y REQUERIMIENTOS
+      GRUPO COMUNICACIONES
+
+DEPARTAMENTO OPERACIONES DE INTELIGENCIA
+  DIVISION CONFIDENCIAL
+  DIVISION INVESTIGACIONES
+  DIVISION OPERACIONES ESPECIALES
+  DIVISION APOYO
+
+DEPARTAMENTO OPERACIONES TECNICAS
+  DIVISION ESCUCHA
+  DIVISION POSTAL
+  DIVISION OBSERVACIONES JUDICIALES
+    SECCION APOYO
+
+DEPARTAMENTO DELEGACIONES
+  SECCION PERSONAL, FINANZAS Y CARGOS
+  SECCION PLANES Y REQUERIMIENTOS
+
+  DELEGACIONES PROVINCIALES
+    TIPO "A"
+      BAHIA BLANCA
+      CORDOBA
+      MENDOZA
+      ROSARIO
+      TUCUMAN
+      LA PLATA
+    TIPO "B"
+      CORRIENTES
+      MAR DEL PLATA
+      NEUQUEN
+      SALTA
+      FORMOSA
+      MISIONES
+
+  DELEGACIONES MINISTERIALES Y MUNICIPALES
+    MINISTERIO DE TRABAJO
+    MINISTERIO DE JUSTICIA
+    MINISTERIO DE ECONOMIA
+    MINISTERIO DE EDUCACION
+    MUNICIPALIDAD BUENOS AIRES

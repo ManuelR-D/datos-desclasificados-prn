@@ -1,0 +1,21 @@
+ORGANIGRAMA DELEGACIONES
+REGIONALES - JURISDICCIONES
+
+ORGANIGRAMA DELEGACION REGIONAL
+
+ENCARG.        JEFATURA        SUBDELEG.
+
+                 |
+            SUBJEFATURA
+                 |
+    SECC. CENTRAL      SECC. COM.       SECC. SITUACION        SECC. REUNION
+
+    MESA DE ENT.      [ilegible]        CONTRAIN-              REUNION
+    Y SALIDA                           TELIGENCIA (C)         MED. PUBLICO
+
+    ADMINIS-                              POLITICA (C)         SERV. SECRETO
+    TRACION                               GREMIAL (C)          Y CONFIDENC.
+                                          SOCIAL ECONOM. (C)   MEDIOS
+                                          EDUCACION Y RELIGION (C)  TECNICOS
+                                          COMUNICAC. SOCIAL (C)    OPER.
+                                          FICHERO Y ARCHIVO        INFORMATIVAS

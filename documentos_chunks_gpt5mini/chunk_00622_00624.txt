@@ -1,0 +1,23 @@
+DISPOSICIONES ESPECIALES SOBRE SEGURIDAD EN LAS COMUNICACIONES.
+
+La seguridad de comunicaciones es la protección resultante de todas las medidas adoptadas para negar información a personas no autorizadas sobre los sistemas de comunicaciones propios. La seguridad de comunicaciones comprende la seguridad física, la seguridad criptográfica y la seguridad de la transmisión.
+
+a) Seguridad Física: En este aspecto, tiene ingerencia directa el personal que integra cada puesto o Centro de Comunicaciones. Por lo tanto es fundamental que el mismo reúna las máximas garantías respecto a sus condiciones profesionales, morales e ideológicas. Al respecto se tomará conciencia en los integrantes del Centro Fijo o Puesto, que deben contribuir con su esfuerzo para que las medidas adoptadas se efectivicen en bien del mantenimiento de reserva respecto al tráfico que se tramita por el mismo.
+
+b) Seguridad Criptográfica: Consiste en la posibilidad de disponer de sistema criptográfico para cifrar y descifrar mensajes y la estricta observación de las instrucciones para operar, destinadas a impedir o por lo menos retardar el desciframiento de los mensajes por parte del oponente.
+
+c) Seguridad en la Transmisión: Tener en cuenta que se debe hacer uso de los medios de transmisión en la medida estrictamente necesaria.
+
+Dentro de ella deben tenerse en cuenta los siguientes aspectos fundamentales:
+
+- Instrucción del Operador: Debe ser tal que se encuentre totalmente familiarizado con el equipo que se pone a su disposición, para lograr el máximo de rendimiento.
+
+- Disciplina del Tráfico: Dar estricto cumplimiento a las disposiciones en tal sentido, indispensable para la eficiencia de la red y factor preponderante para la SEGURIDAD.
+
+- Protección contra la intromisión y escucha.
+
+MEDIOS ALAMBRICOS
+
+El sistema de comunicaciones alámbricas se compone de instalaciones telegráficas y telefónicas. En este caso particular, son líneas telegráficas para el uso del teleimpresor.
+
+/////

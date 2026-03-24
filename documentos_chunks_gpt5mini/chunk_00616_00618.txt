@@ -1,0 +1,55 @@
+b) Enlace Posible: Es la oportunidad de establecer un
+"Enlace Efectivo".
+c) Enlace "Posible" entre autoridades corresponsales:
+Es la posibilidad de cursar comunicaciones entre si,
+dos o más autoridades (Promotor o Destinatario).
+
+2) Comunicación Indirecta: Es la comunicación que requiere
+una o más estaciones retransmisoras para hacer llegar el
+mensaje a destino. Como caso particular, puede
+ser directa la transmisión e indirecta la contestación.
+
+3) Comunicación Multilateral: También se denomina "Comuni-
+cación en Circular" y es la que se transmite en forma
+simultánea a varios corresponsales. Los corresponsales
+receptores deben acusar recibo de recepción a medida
+que sea requerido el mismo por el Centro o Puesto Tras-
+misor.
+
+V.- DENOMINACION DE LAS AUTORIDADES Y ESTACIONES CORRE-
+SPONSALES EN EL TRAFICO.
+
+1) Corresponsales: Los que cursan entre si una comunicación.
+Una comunicación se cursa entre el Promotor y el Desti-
+natario. Pero, en un momento dado de su encaminamiento
+son las "Estaciones" las que estan cursando entre ellas
+las comunicaciones.
+Entonces, pueden ser corresponsales:
+a) El Promotor y el Destinatario entre si.
+b) La estación transmisora y la estación receptora entre
+si.
+
+2) Promotor o Remitente: Autoridad que ordena el mensaje.
+
+3) Destinatario: Autoridad a quien va dirigido el mensaje.
+
+4) Imponer un mensaje: Se entrega por un promotor autori-
+zado, obligatoriamente redactado y listo a transmitir, a un
+Centro de Comunicaciones o a una Estación de Comuni-
+caciones, por la cual le corresponda cursar sus mensajes.
+
+5) Estación de Comunicaciones: (Comúnmente llamada esta-
+ción): Conjunto de equipos e instalaciones accesorias
+establecidos en un lugar determinado, destinados a tra-
+mitir o recibir información por cualquier medio de co-
+municaciones. Este es el significado que se le da en
+el tráfico a la palabra estación.
+
+6) Estación de Origen: Estación de origen es donde el pro-
+motor impone el mensaje para ser cursado y donde se
+inicia la transmisión.
+
+7) Estación Destino: Estación que recibe finalmente y en-
+trega el mensaje al destinatario.
+
+/////

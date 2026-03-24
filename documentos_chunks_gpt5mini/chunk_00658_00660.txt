@@ -1,0 +1,45 @@
+3.3. El mensaje especificado en 3.2. es independiente de
+toda otra información que estas disposiciones [ilegible]
+determinan sobre novedades de líneas y máquinas.
+
+4. Transmisión o recepción de mensajes
+
+4.1. Respetando el orden de prioridad, asignado a los mensa-
+jes, los mismos deberán ser transmitidos en el menor
+tiempo posible. Si por alguna causa de fuerza mayor el
+mensaje no fuera transmitido o entregado dentro de un
+plazo prudencial, deberá dejarse constancia en el ori-
+ginal del mismo, las causas que motivaron dicha demora
+y además se efectuarán las anotaciones correspondientes
+en el libro de Guardia.
+
+4.2. Salvo la existencia de una razón muy especial, en los
+Puestos Centrales no deberán recibirse mensajes de un
+corresponsal para su retransmisión.
+
+En el caso de recibirse, estos deberán tramitarse en
+forma inmediata y posteriormente informará al promo-
+tor del mensaje, mediante un mensaje de servicio, el
+grupo fecha-hora dado por el destinatario. Por [ilegible]
+razón dejará de cumplimentarse esta información.
+
+4.3. En el caso de haberse recibido un mensaje para reencami-
+nar a otro corresponsal y este no pudiera cumplimentar-
+se por razones de fuerza mayor, deberá informarse al
+promotor del mensaje, especificando
+las causas existentes.
+
+4.4. La tolerancia máxima para efectuar una retransmisión
+es "UNA HORA".
+
+5. Transmisión de mensajes para destinatarios cuyo asiento es
+[ilegible] al del lugar donde está instalada la radio del cor-
+responsal.
+
+5.1. Deberá informarse al operador del puesto corresponsal
+que tiene un mensaje para el destinatario deseado, y
+requerirlo que telefónicamente se comunique con el res-
+pectivo destinatario, para que destaque una persona pa-
+ra recibir el mensaje. Cuando dicha persona está en
+máquina y se identifica, recibirá es transmitido el men-
+saje en cuestión.-

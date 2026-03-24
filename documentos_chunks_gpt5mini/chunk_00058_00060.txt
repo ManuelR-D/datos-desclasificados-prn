@@ -1,0 +1,67 @@
+SECRETO
+
+Presidencia de la Nación Argentina
+Secretaría de Informaciones de Estado
+Inteligencia
+
+///
+
+x Departamento ESTUDIOS                               C.II.2.
+  • División Programación                            C.II.2.a.
+  • División Ejecución                               C.II.2.b.
+
+x Departamento CURSOS                                C.II.3.
+  • División Documentación                           C.II.3.a.
+  • División Apoyo Didáctico                         C.II.3.b.
+
+AREA SIDE                                            S.
+
+x AYUDANTIA GENERAL                                  S.AG.
+  • Secretaría Privada                               S.AG.1.
+  • Custodia                                         S.AG.2.
+  • Mayordomía                                       S.AG.3.
+
+- DIRECCION OP.I.17                                  S.I.
+  • Consultores                                      S.I.-.a.
+  • División Apoyo                                   S.I.-.b.
+
+x Departamento DENUNCIAS                             S.I.1.
+  • División Reunión                                 S.I.1.a.
+  • División Evaluación                              S.I.1.b.
+
+x Departamento TAREAS ESPECIALES                     S.I.2.
+  • División Análisis                                S.I.2.a.
+  • División Búsqueda                                S.I.2.b.
+
+x Departamento PLANEAMIENTO                          S.-.1.
+  • División Organización, Política y Doctrina       S.-.1.a.
+  • División Instrucción, Planes y Coordinación      S.-.1.b.
+
+x Departamento FINANZAS                              S.-.2.
+
+SECRETO
+
+Presidencia de la Nación Argentina
+Secretaría de Informaciones de Estado
+Inteligencia
+
+///
+
+  • División Presupuesto                              S.-.2.a.
+  • División Administración Pública                   S.-.2.b.
+  • División Compras                                  S.-.2.c.
+  • División Contabilidad de Materiales               S.-.2.d.
+  • División Administración Secreta                   S.-.2.e.
+
+x Departamento ASESORIA LETRADA                      S.-.3.
+  • División Dictámenes                               S.-.3.a.
+  • División Trabajos Especiales y Asuntos
+    Contenciosos                                      S.-.3.b.
+
+CENTRAL NACIONAL DE INTELIGENCIA (Secretaría General)   D.
+
+- DIRECCION COORDINACION                              D.I.
+  x Departamento PLANES Y DOCTRINA                    D.I.1.
+  x Area INTERIOR                                      D.I.2.
+
+-----------

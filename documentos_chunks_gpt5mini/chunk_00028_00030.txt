@@ -1,0 +1,42 @@
+SECRETO
+
+Presidencia de la Nación Argentina
+Secretaría de Informaciones de Estado
+
+///
+
+. División Enlaces Provinciales.                       A.III.4.b.
+x Delegación SIDE - Córdoba.                           A.III.5.
+x Delegación SIDE - Corrientes.                       A.III.6.
+x Delegación SIDE - Tucumán.                          A.III.7.
+x Delegación SIDE - Mendoza.                          A.III.8.
+x Delegación SIDE - Rosario.                          A.III.9.
+x Delegación SIDE - Neuquén.                          A.III.10.
+x Delegación SIDE - Mar del Plata.                    A.III.11.
+x Delegación SIDE - La Rioja.                         A.III.12.
+x Delegación SIDE - Bahía Blanca.                     A.III.13.
+
+- DIRECCION COMUNICACION SOCIAL.                      A.IV.
+x Departamento INTELIGENCIA.                          A.IV.1.
+. División Reunión Pública.                           A.IV.1.a.
+. División Situación Sicosocial.                      A.IV.1.b.
+
+x Departamento OPERACIONES SICOLOGICAS.               A.IV.2.
+. División Medios Audiovisuales.                      A.IV.2.a.
+. División Medios Escritos y Grafológicos.            A.IV.2.b.
+. División Operaciones Especiales.                    A.IV.2.c.
+
+- DIRECCION ASUNTOS ESPECIALES.                       A.V.
+x Departamento BUSQUEDA.                              A.V.1.
+. División Informes.                                  A.V.1.a.
+. División Reunión Pública.                           A.V.1.b.
+
+x Departamento INTELIGENCIA.                          A.V.2.
+
+x.Departamento SITUACION.                             A.V.3.
+. División Exterior.                                  A.V.3.a.
+. División Interior.                                  A.V.3.b.
+
+x Departamento ANTECEDENTES.                          A.V.4.
+
+///

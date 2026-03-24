@@ -1,0 +1,25 @@
+DEFINICIONES Y ACLARACIONES
+
+I.- METODOS Y PROCEDIMIENTOS
+
+1) Métodos de Comunicaciones: Son las normas generales que determinan las diferentes formas de trasmitir una comunicación, independientemente del medio empleado.
+2) Procedimientos de Comunicaciones: Conjunto de reglas que determinan para cada medio y método, cómo se deben imponer, iniciar, continuar y finalizar las comunica-
+   ciones.
+3) Medio de Comunicación: Medios físicos utilizados para el transporte de la información; por extensión se denominan medios a los diferentes equipos utilizados para transmitir la información.
+
+II.- FORMAS DE COMUNICACION
+
+1) Mensaje: Es cualquier pensamiento o idea que se expresa brevemente, en lenguaje claro o secreto y preparado en una forma adecuada para su transmisión, por cualquier medio de comunicación.
+2) Denominación: Nombre que se le dá a los mensajes con texto claro o cifrado.
+3) Conferencia o Conversación: Son comunicaciones directas que se establecen entre interesados, por razones de servicio o de conducción y por cualquiera de los sistemas de comunicaciones.
+
+III).- TRAFICO
+
+1) Tráfico: Curso de las comunicaciones. También se llama así al total de las comunicaciones cursadas en un canal, por un puesto, centro, etc.
+2) Abreviaturas de Tráfico: Son caracteres simples o combinaciones de letras y o números, tendientes a simplificar y abreviar el tráfico.
+3) Mensaje de servicio: Es el que se cursa entre personal de comunicaciones en relación a cualquier frase de la tramitación del tráfico y "medios de comunicación" utilizados en la red.
+
+IV).- ENLACES Y TIPOS DE COMUNICACION
+
+1) Enlace: Posibilidad de comunicación de un corresponsal con otro.
+a) Enlace efectivo: Es cuando los corresponsales se han asegurado que están en condiciones de cursar comunicaciones entre si.

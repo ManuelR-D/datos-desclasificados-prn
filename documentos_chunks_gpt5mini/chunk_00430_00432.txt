@@ -1,0 +1,50 @@
+DIRECCION LOGISTICA
+
+                DIRECCION
+               SUBDIRECCION                       AYUDANTIA
+
+
+DIVISION              DIVISION                      DIVISION               DIVISION                 DIVISION
+PLANES Y              SERVICIOS DE                 TECNOLOGICA            PERICIAS                 AUTOMOTORES
+OPERACIONES           CONSTRUCCIONES Y
+                      ARSENALES
+
+
+DIVISION PLANES Y OPERACIONES
+    SECCION PLANES
+    SECCION OPERACIONES
+
+DIVISION SERVICIOS DE CONSTRUCCIONES Y ARSENALES
+    SECCION SERVICIOS
+    SECCION CONSTRUCCIONES
+    SECCION ARSENALES
+
+DIVISION TECNOLOGICA
+    SECCION DOCUMENTACION
+    SECCION ABASTECIMIENTO
+    SECCION MANTENIMIENTO ELECTRONICO
+
+DIVISION PERICIAS
+    GRUPO DOCUMENTAC. Y TRAMITES
+    GRUPO TECNICA PERICIAL
+    GRUPO FOTOTECNICO
+    GRUPO PROYECCIONES
+    GRUPO CENTRO DE COPIADO
+    GRUPO OPTICA MECANICA
+
+DIVISION AUTOMOTORES
+    SECCION AUTOMOTORES
+    SECCION IMPRENTA
+
+
+SUBDIRECCION LOGISTICA
+
+MISION
+Asistir y asesorar al Director en sus funciones y tareas a fin
+de contribuir al cumplimiento de la misión de la Dirección.
+
+TAREAS
+1. Reemplazar al Director en su ausencia.
+2. Dirigir, coordinar y supervisar, integrando la cadena de comando, las tareas
+   y actividades a desarrollar por cada una de las dependencias de la
+   Dirección.
